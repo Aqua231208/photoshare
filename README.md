@@ -2,6 +2,10 @@
 
 基于 Spring Boot 3 + Vue 3 的全栈图片交易与社交平台，支持图片上传/分享/交易、实时聊天、全文搜索、管理后台审核，Docker Compose 一键部署。
 
+## 系统功能设计图
+<img width="1044" height="637" alt="photosshare" src="https://github.com/user-attachments/assets/588e53b3-dbfc-4311-bfd5-14d0745935ea" />
+
+
 ## 技术栈
 
 | 层级 | 技术 |
