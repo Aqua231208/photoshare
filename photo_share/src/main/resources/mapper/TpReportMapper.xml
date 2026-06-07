@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="cn.lingnan.photo.mapper.TpReportMapper">
+
+    <resultMap id="BaseResultMap" type="cn.lingnan.photo.entity.TpReport">
+            <id property="id" column="id" />
+            <result property="imageId" column="image_id" />
+            <result property="reporterId" column="reporter_id" />
+            <result property="reportType" column="report_type" />
+            <result property="reportReason" column="report_reason" />
+            <result property="reportStatus" column="report_status" />
+            <result property="handlerId" column="handler_id" />
+            <result property="handleTime" column="handle_time" />
+            <result property="handleRemark" column="handle_remark" />
+            <result property="createTime" column="create_time" />
+            <result property="updateTime" column="update_time" />
+            <result property="isDeleted" column="is_deleted" />
+    </resultMap>
+
+    <sql id="Base_Column_List">
+        id,image_id,reporter_id,report_type,report_reason,report_status,
+        handler_id,handle_time,handle_remark,create_time,update_time,
+        is_deleted
+    </sql>
+</mapper>

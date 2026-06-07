@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="cn.lingnan.photo.mapper.TpChatMsgMapper">
+
+    <resultMap id="BaseResultMap" type="cn.lingnan.photo.entity.TpChatMsg">
+            <id property="id" column="id" />
+            <result property="sendUserId" column="send_user_id" />
+            <result property="recvUserId" column="recv_user_id" />
+            <result property="msgType" column="msg_type" />
+            <result property="content" column="content" />
+            <result property="relateId" column="relate_id" />
+            <result property="isRead" column="is_read" />
+            <result property="sendTime" column="send_time" />
+            <result property="isDeleted" column="is_deleted" />
+    </resultMap>
+
+    <sql id="Base_Column_List">
+        id,send_user_id,recv_user_id,msg_type,content,relate_id,
+        is_read,send_time,is_deleted
+    </sql>
+</mapper>

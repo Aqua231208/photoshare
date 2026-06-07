@@ -1,0 +1,20 @@
+CREATE TABLE tp_order_complaint (
+    id BIGINT NOT NULL AUTO_INCREMENT COMMENT '投诉ID',
+    order_id INT NOT NULL COMMENT '被投诉的订单ID',
+    complainant_id INT NOT NULL COMMENT '投诉人ID(买家)',
+    respondent_id INT NOT NULL COMMENT '被投诉人ID(卖家)',
+    complaint_type TINYINT NOT NULL DEFAULT 4 COMMENT '类型:1商品不符,2质量问题,3未发货,4其他',
+    complaint_reason VARCHAR(500) DEFAULT NULL COMMENT '投诉原因',
+    complaint_status TINYINT NOT NULL DEFAULT 0 COMMENT '状态:0待处理,1已处理,2已驳回',
+    handler_id INT DEFAULT NULL COMMENT '处理人ID',
+    handle_time DATETIME DEFAULT NULL COMMENT '处理时间',
+    handle_remark VARCHAR(500) DEFAULT NULL COMMENT '处理备注',
+    create_time DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    update_time DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+    is_deleted TINYINT NOT NULL DEFAULT 0,
+    PRIMARY KEY (id),
+    KEY idx_order_id (order_id),
+    KEY idx_complainant_id (complainant_id),
+    KEY idx_respondent_id (respondent_id),
+    KEY idx_complaint_status (complaint_status)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COMMENT='订单投诉表';
